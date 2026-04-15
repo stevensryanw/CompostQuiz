@@ -1,0 +1,23 @@
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# AWS credentials and config
+.aws/
+**/credentials
+**/config
+
+# Build and tooling
+node_modules/
+dist/
+build/
+coverage/
+
+# OS and editor noise
+.DS_Store
+.vscode/
+.idea/
