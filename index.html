@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Compost IQ: What's your level?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="quiz-shell">
+    <header class="hero">
+      <div class="hero-layout">
+        <img class="brand-logo" src="assets/wastenaut.png" alt="Waste Knot logo">
+        <div class="hero-copy">
+          <h1>Compost IQ: What's your level?</h1>
+          <p class="hero-subtitle">15 quick questions. Answer one at a time and find your compost level.</p>
+        </div>
+      </div>
+    </header>
+
+    <section id="quiz-stage" class="quiz-stage" aria-live="polite">
+      <div class="quiz-meta">
+        <span id="progress-pill" class="pill">Question 1 of 15</span>
+        <span id="answered-pill" class="pill">Answered 0/15</span>
+      </div>
+
+      <h2 id="question-text" class="question-text"></h2>
+
+      <div id="options-grid" class="options-grid" role="radiogroup" aria-label="Answer choices"></div>
+
+      <p id="nav-warning" class="nav-warning hidden"></p>
+
+      <div class="nav-row">
+        <button type="button" id="prev-btn" class="nav-btn secondary">Back</button>
+        <button type="button" id="next-btn" class="nav-btn primary">Next</button>
+        <button type="button" id="submit-btn" class="nav-btn primary hidden">Submit Quiz</button>
+      </div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="score-box">
+        <h2>Your Compost Result</h2>
+        <p id="score-line"></p>
+        <p id="level-line"></p>
+        <div class="buddy-card">
+          <img id="buddy-image" class="buddy-image" src="" alt="">
+          <div class="buddy-copy">
+            <p class="buddy-label">Your Level Buddy</p>
+            <p id="buddy-name" class="buddy-name"></p>
+          </div>
+          <div class="share-box">
+            <h3>Share your results!</h3>
+            <div class="share-actions">
+              <button type="button" id="download-png-btn" class="nav-btn secondary">Download</button>
+              <button type="button" id="share-png-btn" class="nav-btn secondary">Share</button>
+              <button type="button" id="copy-link-btn" class="nav-btn secondary">Copy Quiz Link</button>
+            </div>
+            <p id="share-status" class="share-status hidden" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <div id="resources-box" class="resources-box">
+        <h3>More Resources</h3>
+        <p id="resources-message" class="resources-message"></p>
+        <div class="resource-links">
+          <a class="resource-link" href="https://www.wastenautri.com/blog" target="_blank" rel="noopener noreferrer">WasteNaut Blog</a>
+          <a class="resource-link" href="https://www.wastenautri.com/our-services" target="_blank" rel="noopener noreferrer">WasteNaut Services</a>
+        </div>
+      </div>
+
+      <div class="review-header">
+        <h3>Review your answers!</h3>
+      </div>
+
+      <div id="review-list" class="review-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260414-2315" defer></script>
+</body>
+</html>
